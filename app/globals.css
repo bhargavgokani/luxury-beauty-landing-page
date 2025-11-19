@@ -1,0 +1,120 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+}
+
+:root {
+  /* Warm, creamy luxury palette */
+  --background: oklch(0.98 0.01 85); /* Soft Cream #FDFCF8 */
+  --foreground: oklch(0.20 0.02 85); /* Soft Charcoal #2D2A26 */
+  
+  --card: oklch(0.99 0.005 85);
+  --card-foreground: oklch(0.20 0.02 85);
+  
+  --popover: oklch(0.99 0.005 85);
+  --popover-foreground: oklch(0.20 0.02 85);
+  
+  --primary: oklch(0.20 0.02 85); /* Charcoal */
+  --primary-foreground: oklch(0.98 0.01 85); /* Cream */
+  
+  --secondary: oklch(0.94 0.02 85); /* Darker Cream/Beige #F0EFEA */
+  --secondary-foreground: oklch(0.20 0.02 85);
+  
+  --muted: oklch(0.96 0.01 85);
+  --muted-foreground: oklch(0.50 0.02 85);
+  
+  --accent: oklch(0.92 0.03 95); /* Soft Sage/Beige hint */
+  --accent-foreground: oklch(0.20 0.02 85);
+  
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.98 0.01 85);
+  
+  --border: oklch(0.90 0.01 85);
+  --input: oklch(0.90 0.01 85);
+  --ring: oklch(0.20 0.02 85);
+  
+  --radius: 0rem; /* Sharp corners for luxury feel, or very slight */
+}
+
+.dark {
+  /* Dark luxury mode - deep charcoal/brown */
+  --background: oklch(0.15 0.02 85);
+  --foreground: oklch(0.95 0.01 85);
+  
+  --card: oklch(0.18 0.02 85);
+  --card-foreground: oklch(0.95 0.01 85);
+  
+  --popover: oklch(0.18 0.02 85);
+  --popover-foreground: oklch(0.95 0.01 85);
+  
+  --primary: oklch(0.95 0.01 85);
+  --primary-foreground: oklch(0.15 0.02 85);
+  
+  --secondary: oklch(0.22 0.02 85);
+  --secondary-foreground: oklch(0.95 0.01 85);
+  
+  --muted: oklch(0.22 0.02 85);
+  --muted-foreground: oklch(0.70 0.01 85);
+  
+  --accent: oklch(0.25 0.02 85);
+  --accent-foreground: oklch(0.95 0.01 85);
+  
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.95 0.01 85);
+  
+  --border: oklch(0.25 0.02 85);
+  --input: oklch(0.25 0.02 85);
+  --ring: oklch(0.80 0.01 85);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
